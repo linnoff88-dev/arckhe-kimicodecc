@@ -1,8 +1,8 @@
 ï»¿# Kimi Code
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -108,7 +108,7 @@ A chave sêÂ³ êÂ© resolvida **depois** do `source`, jêÂ¡ dentro da
 ## Estrutura
 
 ```
-kimicodecc/
+arckhe-kimicodecc/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md
 ê¢âÅê¢ââ¬ê¢ââ¬ doc/
 ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ kimi-code-openrouter.md   # material de origem
@@ -120,6 +120,6 @@ kimicodecc/
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
