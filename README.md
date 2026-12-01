@@ -1,4 +1,4 @@
-[![arckhe-kimicodecc — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kimicodecc/)
+[![arckhe-kimicodecc — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kimicodecc/guia/index.html)
 
 # Kimi Code
 
